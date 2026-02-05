@@ -1,0 +1,216 @@
+body {
+  background-image: url("bgg.jpg");
+  min-height: 100vh;
+  font-family: sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background-color: rgb(250, 244, 244);
+  width: 700px;
+  max-width: 95%;
+  height: auto;
+  margin: 70px auto 20px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* style for header of box */
+.header {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: rgb(243, 101, 122);
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.input-div {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+input {
+  width: calc(100% - 90px);
+  height: 50px;
+  padding: 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#add-btn {
+  background-color: rgb(247, 127, 145);
+  width: 80px;
+  height: 50px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+#add-btn:hover {
+  background-color: rgb(241, 75, 100);
+  transform: translateY(1px);
+}
+
+.task-item {
+  width: 100%;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  background-color: rgb(252, 243, 244);
+  border-radius: 10px;
+  padding: 10px 15px;
+  box-sizing: border-box;
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.task-text {
+  flex: 1;
+  font-weight: 800;
+  color: #333;
+  font-size: 18px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  margin: 0;
+  min-width: 0;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  color: #999;
+}
+
+.delete-btn {
+  background-color: rgb(247, 127, 145);
+  width: 80px;
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  background-color: rgb(241, 75, 100);
+  transform: translateY(1px);
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  font-size: 16px;
+}
+
+/* Media Queries للموبايل */
+@media (max-width: 768px) {
+  .container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  input {
+    font-size: 14px;
+    width: calc(100% - 80px);
+  }
+
+  #add-btn {
+    width: 70px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .task-item {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .task-text {
+    font-size: 15px;
+  }
+
+  .delete-btn {
+    width: 70px;
+    height: 40px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 10px auto;
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  input {
+    font-size: 13px;
+    padding: 0 10px;
+    width: calc(100% - 70px);
+  }
+
+  #add-btn {
+    width: 60px;
+    font-size: 13px;
+    height: 45px;
+  }
+
+  .task-item {
+    gap: 6px;
+    padding: 8px;
+  }
+
+  .task-text {
+    font-size: 14px;
+  }
+
+  .delete-btn {
+    width: 60px;
+    height: 38px;
+    font-size: 12px;
+  }
+}
